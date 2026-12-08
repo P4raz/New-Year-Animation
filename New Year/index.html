@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#030713">
+
+    <title>The World's Biggest New Year Celebration | 2027</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="experience">
+
+        <canvas id="worldCanvas"></canvas>
+
+        <div class="vignette"></div>
+
+        <!-- Top navigation -->
+        <header class="top-bar">
+            <div class="brand">
+                <span class="brand-indicator"></span>
+                <span>GLOBAL CELEBRATION</span>
+            </div>
+
+            <div class="year-label">2027 EDITION</div>
+        </header>
+
+        <!-- Opening title -->
+        <section class="intro-overlay" id="introOverlay">
+
+            <div class="intro-content">
+
+                <span class="eyebrow">ONE PLANET. ONE CELEBRATION.</span>
+
+                <h1>
+                    THE WORLD'S<br>
+                    BIGGEST NEW YEAR<br>
+                    <span>CELEBRATION</span>
+                </h1>
+
+                <p>
+                    From one corner of the world to another,
+                    we welcome a new beginning.
+                </p>
+
+                <button id="startButton" class="primary-button">
+                    <span>EXPLORE THE CELEBRATION</span>
+                    <span class="button-arrow">→</span>
+                </button>
+
+                <div class="intro-footer">
+                    A JOURNEY AROUND THE WORLD
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Scene information -->
+        <section class="scene-information" id="sceneInformation">
+
+            <span class="scene-location" id="sceneLocation">
+                PLANET EARTH
+            </span>
+
+            <h2 id="sceneTitle">
+                ONE WORLD
+            </h2>
+
+            <p id="sceneDescription">
+                A new beginning is approaching.
+            </p>
+
+        </section>
+
+        <!-- Countdown -->
+        <section class="countdown-overlay" id="countdownOverlay">
+
+            <span class="countdown-caption">
+                THE WORLD IS READY
+            </span>
+
+            <div id="countdownNumber">10</div>
+
+            <span class="countdown-subtitle">
+                COUNTING DOWN TO 2027
+            </span>
+
+        </section>
+
+        <!-- Final celebration -->
+        <section class="final-overlay" id="finalOverlay">
+
+            <span class="final-eyebrow">
+                A NEW CHAPTER BEGINS
+            </span>
+
+            <h1>
+                WELCOME<br>
+                <span>2027</span>
+            </h1>
+
+            <p>
+                New dreams. New opportunities. New beginnings.
+            </p>
+
+            <div class="final-divider"></div>
+
+            <span class="final-message">
+                HAPPY NEW YEAR!
+            </span>
+
+        </section>
+
+        <!-- Timeline -->
+        <div class="timeline-container" id="timelineContainer">
+
+            <div class="timeline-header">
+                <span id="timelineScene">GLOBAL JOURNEY</span>
+                <span id="timeDisplay">00:00 / 01:00</span>
+            </div>
+
+            <div class="timeline-track">
+                <div class="timeline-progress" id="timelineProgress"></div>
+            </div>
+
+            <div class="timeline-labels">
+                <span>EARTH</span>
+                <span>CITIES</span>
+                <span>COUNTDOWN</span>
+                <span>2027</span>
+            </div>
+
+        </div>
+
+        <!-- Controls -->
+        <footer class="controls" id="controls">
+
+            <button id="playPauseButton" class="control-button">
+                <span id="playPauseIcon">Ⅱ</span>
+                <span id="playPauseText">PAUSE</span>
+            </button>
+
+            <button id="restartButton" class="control-button">
+                ↺ <span>RESTART</span>
+            </button>
+
+            <div class="controls-right">
+                <span class="live-indicator"></span>
+                <span>GLOBAL COUNTDOWN EXPERIENCE</span>
+            </div>
+
+        </footer>
+
+    </main>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
